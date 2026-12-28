@@ -36,6 +36,7 @@
 #include <stdbool.h>
 #endif
 
+#include <stdint.h>
 
 //
 // The packed attribute forces structures to be packed into the minimum 

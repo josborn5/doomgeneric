@@ -4,7 +4,7 @@
 
 #include "doomgeneric.h"
 
-pixel_t* DG_ScreenBuffer = NULL;
+pixel_t* DG_ScreenBuffer = 0;
 
 void M_FindResponseFile(void);
 void D_DoomMain (void);

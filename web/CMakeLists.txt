@@ -29,11 +29,12 @@ add_subdirectory(../doomgeneric ./lib-output)
 add_executable(doomgeneric-web
     doomgeneric_web.c
 )
-#message (source dir: ${CMAKE_SOURCE_DIR})
 
-#target_include_directories(doom-tl PRIVATE
-#	${CMAKE_SOURCE_DIR}/stdlib
-#)
+message (source dir: ${CMAKE_SOURCE_DIR})
+
+target_include_directories(doom-tl PRIVATE
+	${CMAKE_SOURCE_DIR}/stdlib
+)
 
 target_link_libraries(
 	doomgeneric-web
