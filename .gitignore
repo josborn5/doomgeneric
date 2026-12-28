@@ -5,8 +5,12 @@
 *.log
 *.user
 *~
+*.swp
 .vs/
 Debug/
 Release/
 Build/
 doomgeneric.map
+
+cmake-build/
+
