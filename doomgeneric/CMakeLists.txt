@@ -9,6 +9,7 @@ message("CMAKE_CURRENT_LIST_DIR=${CMAKE_CURRENT_LIST_DIR}")
 add_library(
 	doom-tl
 	doomgeneric.c
+	d_main.c
 )
 target_compile_options(
 	doom-tl PRIVATE
