@@ -1,2 +1,4 @@
-int isspace(int character);
+int isspace(int chr);
+
+int toupper(int chr);
 
