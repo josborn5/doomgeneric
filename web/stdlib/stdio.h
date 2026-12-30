@@ -1,9 +1,15 @@
+#ifndef doomgeneric_stdio
+#define doomgeneric_stdio
+
+#define FILE const char
+#define SEEK_END 0
+#define SEEK_SET 1
+
 #include <stddef.h>
 
-#define FILE char
+const char* stderr = "";
+const char* stdout = "";
 
-#define stderr 0
-#define stdout 0
 
 void printf(const char* format, ...);
 
@@ -19,6 +25,10 @@ int fclose(FILE* stream);
 
 long ftell(FILE* stream);
 
+size_t fwrite(const char* buffer, size_t size, size_t count, FILE* stream);
+
+int fseek(FILE* stream, long offset, int origin);
+
 size_t fread(void* buffer, size_t size, size_t count, FILE* stream);
 
 int remove(const char* filename);
@@ -33,3 +43,6 @@ int putchar(int chr);
 
 int sscanf(FILE* stream, const char* format, ...);
 
+int vsnprintf(char* restrict buffer, size_t bufsz, const char* restrict format, ...);
+
+#endif

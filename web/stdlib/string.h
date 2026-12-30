@@ -16,3 +16,9 @@ char* strdup(const char* str);
 
 char* strchr(const char* str, int chr);
 
+char* strstr(const char* str, const char* substr);
+
+int strncmp(const char* lhs, const char* rhs, size_t count);
+
+char* strncpy(char* dest, const char* src, size_t count);
+

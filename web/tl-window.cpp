@@ -85,6 +85,7 @@ int tl::RunWindowUpdateLoop(
 extern "C" int tl_tick(int dt)
 {
 	doomgeneric_Tick();
+	return 0;
 //	int return_val = updateWindowCallback(tl::s_input, dt, tl::s_vb);
 //	tl::s_input.reset();
 //	return return_val;
