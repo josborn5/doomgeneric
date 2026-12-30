@@ -7,8 +7,8 @@
 
 #include <stddef.h>
 
-const char* stderr = "";
-const char* stdout = "";
+extern const char* stderr;
+extern const char* stdout;
 
 
 void printf(const char* format, ...);
