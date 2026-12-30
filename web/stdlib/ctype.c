@@ -3,10 +3,10 @@ int isspace(int chr) {
 }
 
 int toupper(int chr) {
-	if (chr >= 'A' && chr <= 'Z') {
-		return chr;
+	if (chr >= 'a' && chr <= 'z') {
+		return chr + 'A' - 'a';
 	}
 
-	return chr + 'A' - 'a';
+	return chr;
 }
 
