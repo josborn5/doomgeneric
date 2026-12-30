@@ -25,6 +25,7 @@ add_link_options(
 )
 
 add_subdirectory(../doomgeneric ./lib-output)
+add_subdirectory(stdlib)
 
 add_executable(doomgeneric-web
     doomgeneric_web.c
@@ -45,6 +46,7 @@ target_include_directories(doomgeneric-web PRIVATE
 target_link_libraries(
 	doomgeneric-web
 	doom-tl
+	web-std-lib
 )
 
 target_link_options(doomgeneric-web PRIVATE
